@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b100d"><meta name="description" content="BUSINESS HQ — founder operating system">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml">
+<title>BUSINESS HQ — Founder Operating System</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#dashboard"><span class="brand-mark">B</span><span><b>BUSINESS HQ</b><small>FOUNDER OPERATING SYSTEM</small></span></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav">
+    <button data-page="dashboard" class="active">◫ <span>Overview</span></button>
+    <button data-page="ai">✳ <span>AI Command Centre</span></button>
+    <button data-page="founder">◎ <span>Founder profile</span></button>
+    <button data-page="discovery">⌕ <span>Business discovery</span></button>
+    <button data-page="architecture">⌘ <span>Business portfolio</span></button>
+    <button data-page="products">◇ <span>Product studio</span></button>
+    <button data-page="finance">£ <span>Financial HQ</span></button>
+    <button data-page="marketing">↗ <span>Brand & marketing</span></button>
+    <button data-page="operations">⚙ <span>Operations HQ</span></button>
+    <button data-page="projects">☷ <span>Projects & tasks</span></button>
+    <button data-page="academy">▤ <span>Founder academy</span></button>
+    <button data-page="knowledge">▧ <span>Knowledge centre</span></button>
+    <button data-page="settings">⚙ <span>Settings & backup</span></button>
+  </nav>
+  <div class="sidebar-foot"><i></i><span id="connectionLabel">Offline-ready workspace</span></div>
+</aside>
+<main class="main">
+  <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open navigation">☰</button><div><div class="eyebrow" id="eyebrow">FOUNDER CONTROL CENTRE</div><h1 id="pageTitle">Good afternoon, Founder.</h1></div><div class="top-actions"><span class="save-state" id="saveState">Ready</span><button class="btn" id="backupBtn">Export backup</button><button class="btn primary" id="quickTask">＋ Add task</button></div></header>
+  <section id="view" aria-live="polite"></section>
+  <footer>BUSINESS HQ <span>·</span> Founder workspace <span>·</span> Keep evidence and decisions connected.</footer>
+</main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<dialog id="modal"><form method="dialog" id="modalForm"><div class="modal-head"><div><div class="eyebrow" id="modalEyebrow">NEW RECORD</div><h2 id="modalTitle">Create record</h2></div><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="modalBody"></div><div class="modal-actions"><button class="btn" value="cancel">Cancel</button><button class="btn primary" id="modalSave" value="default">Save record</button></div></form></dialog>
+<script src="/app.js" defer></script>
+</body></html>
